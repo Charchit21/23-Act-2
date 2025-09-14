@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>Join then pop</title>
+    </head>
+    <body>
+        <h1>My JavaScript Array</h1>
+
+        <p id="firstjoin"></p>
+        <p id="firstpop"></p>
+        <p id="secondpop"></p>
+        <script>
+            var Fruits = ["Apple" , "Bannana" , "Papaya", "Kiwi" , "Mango"] ;
+            document.getElementById("firstjoin").innerHTML = Fruits.join("*") ;
+
+            document.getElementById("firstpop").innerHTML = Fruits ;
+            Fruits.pop() ;
+
+            document.getElementById("secondpop").innerHTML = Fruits  ;
+        </script>
+    </body>
+</html>
